@@ -4,7 +4,7 @@
 `C:\Users\tkdals\dev\app\coupley` (GitHub `melkkdev/coupley`, 작업 브랜치 `design/readdy-redesign`)
 
 ## 현재 상태
-Readdy 리디자인 + 스토어 출시 준비 코드 완료(2026-11-24, `3bf8e13` push). Functions·개인정보처리방침 배포 완료, Codemagic iOS 서명 설정(인증서·프로파일) 진행 중.
+Readdy 리디자인 + 스토어 출시 준비 코드 완료(2026-11-24, `3bf8e13` push). README 최신화(2026-12-03). Functions·개인정보처리방침 배포 완료, Codemagic iOS 서명 설정(인증서·프로파일) 진행 중.
 
 ---
 
