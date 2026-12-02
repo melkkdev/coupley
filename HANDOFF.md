@@ -127,6 +127,13 @@ Readdy 리디자인 + 스토어 출시 준비 코드 완료(2026-11-24, `3bf8e13
 - [ ] 스토어 정보: 스크린샷, 데이터 보안/App Privacy, 심사용 테스트 번호(010-1234-1234 / 123456)
 - [ ] 리디자인 QA 후 `main` 병합
 - [ ] Functions 빌드 이미지 정리 경고 확인 (Artifact Registry)
+- [x] README 최신화 (2026-12-03) — 로그인 방식·하단 탭·기념일·푸시·탈퇴, 스크린샷 8장(`docs/screenshots/2026-11-16`), Cloud Functions 표, 테스트, 실행 방법
+- [ ] `docs/FEATURES.md`, `docs/INTRODUCTION.md`에 남은 "이메일 로그인" 표현 정리 (README에서 링크됨)
+- [ ] `.fvmrc`가 3.38.9로 남아 있음 → 실제 빌드 버전 3.44.2로 맞출지 결정
+- [ ] Firestore 보안 규칙(`isMyPartner` 등)이 저장소에 없음 → `firestore.rules`로 가져와 버전 관리 검토
+
+### 면접 준비 (저장소 밖)
+- `C:\Users\tkdals\dev\app\coupley_interview_prep.txt` — 실제 코드 기준 예상 질문·답변 (커밋하지 않음, 약점 분석 포함)
 
 ---
 
